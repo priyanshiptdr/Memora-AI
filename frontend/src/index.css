@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Memora AI Design Tokens - Light Mode */
+    --background: 210 40% 98%;          /* #F8FAFC */
+    --foreground: 221 39% 11%;          /* #111827 Navy */
+    --card: 0 0% 100%;
+    --card-foreground: 221 39% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 221 39% 11%;
+    --primary: 239 84% 67%;             /* #6366F1 Indigo */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 258 90% 66%;           /* #8B5CF6 Violet */
+    --secondary-foreground: 0 0% 100%;
+    --muted: 214 32% 94%;
+    --muted-foreground: 215 16% 42%;
+    --accent: 239 84% 96%;
+    --accent-foreground: 239 74% 48%;
+    --success: 142 76% 36%;             /* #16A34A */
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;              /* #F59E0B */
+    --warning-foreground: 221 39% 11%;
+    --destructive: 0 84% 60%;           /* #EF4444 */
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 32% 90%;
+    --input: 214 32% 88%;
+    --ring: 239 84% 67%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* Memora AI Design Tokens - Dark Mode */
+    --background: 222 47% 7%;
+    --foreground: 210 40% 98%;
+    --card: 221 39% 11%;                /* #111827 Navy */
+    --card-foreground: 210 40% 98%;
+    --popover: 221 39% 11%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 239 84% 67%;             /* #6366F1 Indigo */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 258 90% 66%;           /* #8B5CF6 Violet */
+    --secondary-foreground: 0 0% 100%;
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 68%;
+    --accent: 239 45% 20%;
+    --accent-foreground: 239 95% 82%;
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 221 39% 11%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 217 33% 20%;
+    --input: 217 33% 22%;
+    --ring: 239 84% 67%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
